@@ -1,1 +1,4 @@
-Welcome to the dekitatete-train-data wiki!
+できたて路線データWikiへようこそ!
+==============================
+
+できたて路線データは[できたてサーバー(猫)](https://www.dekitateserver.com)内の鉄道路線情報をまとめたデータを提供します。
